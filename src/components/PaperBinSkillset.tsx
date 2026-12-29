@@ -5,8 +5,8 @@ import Matter from "matter-js";
 import * as THREE from "three";
 
 const SKILL_ITEMS = [
-  "REST API", "MySQL", "DBMS", "Spring Boot", "GitHub", "AWS",
-  "React", "Three.js", "C++", "HTML", "JavaScript",
+  "REST API", "MySQL", "DBMS", "FastAPI", "GitHub", "AWS",
+  "React", "Three.js", "C++", "TypeScript", "JavaScript",
   "Framer", "Docker", "GSAP"
 ];
 const M = Matter;

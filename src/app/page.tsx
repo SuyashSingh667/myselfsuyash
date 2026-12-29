@@ -81,7 +81,7 @@ interface Project {
 const projects: Project[] = [
   {
     title: "Tribe",
-    description: "Centralised campus clubs and events hub with custom calendar-based planning, event discovery, and light AI recommendations.",
+    description: "Centralized campus clubs and events hub built with React, TypeScript, Vite, and Tailwind CSS — featuring dynamic calendar planning, real-time filtering, multi-council portals, and AI interest-vector club matching.",
     image: "/images/projects/tribe_poster.jpg?v=10",
     link: "https://tribe-app-omega.vercel.app",
     github: "https://github.com/SuyashSingh667/TRIBE_BENNETT",
@@ -89,7 +89,7 @@ const projects: Project[] = [
   },
   {
     title: "SkySentinel",
-    description: "Space situational awareness platform monitoring satellite risks in Earth's orbit, integrating live TLE data with interactive 3D visualisation.",
+    description: "Space situational awareness platform built with React, TypeScript, Tailwind CSS, Three.js, CesiumJS, and Flask — integrating live TLE data for real-time satellite tracking, collision prediction, and space weather insights.",
     image: "/images/projects/skysentinel_yellow.jpg",
     link: "https://sky-sentinal.vercel.app",
     live: "https://sky-sentinal.vercel.app",
@@ -105,7 +105,7 @@ const projects: Project[] = [
   },
   {
     title: "Pram Engine",
-    description: "Hardware-aware AI model compression and token optimization engine with real-time telemetry, Python SDK integration, and retro OS analytics.",
+    description: "Hardware-aware AI optimization telemetry platform built with FastAPI, Python, and SQLite that logs memory and latency savings from model quantization and pruning, featuring PBKDF2-secured auth and a retro Windows 95 analytics dashboard.",
     image: "/images/projectPosters/in_this_blue_vhs_style_image_remove_the_adobe_stock_watermark_and_the_vertical.jpg",
     link: "https://pram-engine.vercel.app/",
     github: "https://github.com/SuyashSingh667/PRAM-Engine",
@@ -117,29 +117,29 @@ const experiences = [
   {
     num: "01",
     org: "IIT Kanpur",
-    role: "Software Dev & Research Analytics Intern",
-    desc: "Re-engineered the DoRA Giveaway Portal to streamline donor registration. Architected real-time analytical dashboards consuming REST endpoints for live CSR data tracking, and conducted quantitative analysis for 7 infrastructure project proposals.",
-    tags: ["DoRA Portal Refactor", "CSR Analytics Dashboards", "RESTful API Integration", "Quantitative Research"],
+    role: "Software Development & Research Analytics Intern",
+    desc: "Re-engineered the DoRA Giveaway Portal, restructuring component architecture and integrating RESTful APIs to streamline donor registration. Architected real-time analytical dashboards using JavaScript and Fetch API for live CSR tracking and automated Excel report generation, while co-authoring 7 infrastructure-focused project proposals.",
+    tags: ["DoRA Portal Refactor", "CSR Analytics & Excel", "RESTful API Integration", "Quantitative Research"],
   },
   {
     num: "02",
     org: "SAIL Bokaro Steel Plant",
     role: "Project Intern",
-    desc: "Designed and deployed an NLP-based incident classification model under the CGM to categorize plant safety hazards in real time. Built an automated reporting and audit dashboard to replace manual incident-sorting workflows across departments.",
-    tags: ["NLP & Classification", "Flask & Python", "Safety Audit Platform", "Process Digitization"],
+    desc: "Built an end-to-end AI Safety Intelligence Platform under the CGM enabling plant workers to report hazards via voice or text across 6 categories. Integrated Whisper, DistilBERT, and NER with a FAISS-backed RAG pipeline over BSL SOPs, plus a Flask REST API with JWT auth and Sentence-BERT similarity search to flag recurring hazards.",
+    tags: ["AI Safety Platform", "Whisper & RAG (FAISS)", "DistilBERT & NER", "Flask & Sentence-BERT"],
   },
   {
     num: "03",
     org: "CodeChef Bennett University",
     role: "President — CodeChef Chapter",
-    desc: "Led and organized 10+ coding contests and technical events with over 1000+ cumulative participants. Managed core team operations, event coordination, and marketing outreach.",
+    desc: "Led and organized 10+ coding contests and technical events with over 1000+ cumulative participants. Managed core team operations, event coordination, sponsorships, and marketing outreach.",
     tags: ["Leadership", "Event Management", "Operations"],
   },
   {
     num: "04",
     org: "Bennett University",
     role: "B.Tech Computer Science",
-    desc: "Specialization in Cloud Computing. CGPA: 8.98 / 10. Relevant courses: Data Structures, Analysis of Algorithms, Design of Cloud Architectural Solutions, React, DBMS.",
+    desc: "Specialization in Cloud Computing. CGPA: 8.6 / 10. Relevant courses: Data Structures, Analysis of Algorithms, Design of Cloud Architectural Solutions, React, Database Management System.",
     tags: ["Cloud Computing", "DSA & Algorithms", "React & DBMS"],
   },
 ];
