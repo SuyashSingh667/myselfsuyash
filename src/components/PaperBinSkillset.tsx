@@ -5,9 +5,9 @@ import Matter from "matter-js";
 import * as THREE from "three";
 
 const SKILL_ITEMS = [
-  "REST API", "MySQL", "DBMS", "FastAPI", "GitHub", "AWS",
-  "React", "Three.js", "C++", "TypeScript", "JavaScript",
-  "Framer", "Docker", "GSAP"
+  "React.js", "Next.js", "TypeScript", "Python", "Three.js", "Tailwind",
+  "FastAPI", "Flask", "AWS", "NLP / RAG", "REST API",
+  "SQL", "Docker", "GSAP"
 ];
 const M = Matter;
 const N = SKILL_ITEMS.length;
