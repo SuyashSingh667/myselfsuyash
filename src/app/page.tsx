@@ -113,7 +113,7 @@ const projects: Project[] = [
   },
   {
     title: "Musakui",
-    description: "Victorian Kanji Studio — an interactive Japanese kanji, katakana, and grammar learning platform built with TypeScript for daily structured practice.",
+    description: "Musakui helps you master JLPT N5–N1 kanji, kana, and grammar with stroke-order practice, mnemonic stories, and spaced repetition. Sync your progress across web and iPhone with interactive Home Screen and Lock Screen widgets.",
     image: "/images/projects/musakui_poster.jpg",
     link: "https://musakui.vercel.app/",
     github: "https://github.com/SuyashSingh667/musakui",
