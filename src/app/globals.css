@@ -225,8 +225,14 @@ body {
   color: inherit;
 }
 
-/* Spicy Tuna Sushi - https://www.cursors-4u.com/cursor/spicy-tuna-sushi */
-* {
-  cursor: url('/spicy-tuna-sushi.png') 34 32, auto !important;
+/* Gyroscope Cursor + Spicy Tuna Sushi (hide native cursor on fine-pointer devices) */
+@media (hover: hover) and (pointer: fine) {
+  * {
+    cursor: none !important;
+  }
+  input,
+  textarea,
+  [contenteditable="true"] {
+    cursor: text !important;
+  }
 }
-/* End www.Cursors-4U.com Code */

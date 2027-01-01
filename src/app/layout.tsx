@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/components/ThemeProvider";
+import { GyroscopeCursor } from "@/components/GyroscopeCursor";
 
 export const viewport: Viewport = {
   width: "device-width",
@@ -71,7 +72,10 @@ export default function RootLayout({
         <link rel="preload" href="/images/projectPosters/in_this_blue_vhs_style_image_remove_the_adobe_stock_watermark_and_the_vertical.jpg" as="image" />
       </head>
       <body className="min-h-full flex flex-col">
-        <ThemeProvider>{children}</ThemeProvider>
+        <ThemeProvider>
+          <GyroscopeCursor />
+          {children}
+        </ThemeProvider>
       </body>
     </html>
   );
