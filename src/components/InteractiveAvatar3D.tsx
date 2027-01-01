@@ -413,7 +413,7 @@ export default function InteractiveAvatar3D({
   return (
     <div 
       className="relative w-full h-full flex items-center justify-center select-none"
-      style={{ touchAction: "none" }}
+      style={{ touchAction: "pan-y" }}
     >
       {loading && (
         <div className="absolute inset-0 flex items-center justify-center bg-zinc-950/20 dark:bg-black/20 backdrop-blur-sm z-10 rounded-xl">

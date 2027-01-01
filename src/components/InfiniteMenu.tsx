@@ -515,7 +515,7 @@ class ArcballControl {
       vec2.set(this.pointerPos, e.clientX, e.clientY);
     });
 
-    canvas.style.touchAction = 'none';
+    canvas.style.touchAction = 'pan-y';
   }
 
   update(deltaTime: number, targetFrameDuration = 16) {

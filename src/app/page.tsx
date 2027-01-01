@@ -788,7 +788,10 @@ export default function Home() {
   useEffect(() => {
     if (typeof window === "undefined") return;
 
+    ScrollTrigger.config({ ignoreMobileResize: true });
+
     let ctx: gsap.Context | null = null;
+    let lastWidth = window.innerWidth;
 
     const initGSAP = () => {
       if (ctx) ctx.revert();
@@ -836,6 +839,9 @@ export default function Home() {
     const timer3 = setTimeout(initGSAP, 1200);
 
     const handleResize = () => {
+      // Ignore vertical-only resizes caused by mobile browser address bar show/hide
+      if (window.innerWidth === lastWidth) return;
+      lastWidth = window.innerWidth;
       initGSAP();
     };
     window.addEventListener("resize", handleResize);
@@ -889,7 +895,7 @@ export default function Home() {
   const highlightedSkills = hoveredCategory ? CATEGORIES[hoveredCategory] || [] : [];
 
   return (
-    <main className="min-h-screen w-full bg-[#fafafa] text-[#171717] transition-colors duration-500 dark:bg-[#0a0a0a] dark:text-[#ededed] overflow-x-hidden">
+    <main className="min-h-screen w-full bg-[#fafafa] text-[#171717] transition-colors duration-500 dark:bg-[#0a0a0a] dark:text-[#ededed] overflow-x-clip">
       <LoadingScreen onFinish={() => setLoadingFinished(true)} />
 
 
@@ -1002,7 +1008,7 @@ export default function Home() {
       {/* ════════════════════════════════════════════════════════════════════════
           01 — WORK
       ════════════════════════════════════════════════════════════════════════ */}
-      <section id="work" className="relative w-full flex flex-col bg-[#fafafa] dark:bg-[#0a0a0a] border-b border-black/5 dark:border-white/5 transition-colors duration-500 overflow-x-hidden">
+      <section id="work" className="relative w-full flex flex-col bg-[#fafafa] dark:bg-[#0a0a0a] border-b border-black/5 dark:border-white/5 transition-colors duration-500 overflow-x-clip">
         <Chapter num="01" eyebrow="Selected Work" title="Projects." isMobile={isMobile} />
 
         <div className="relative w-full h-[52vh] sm:h-[62vh] md:h-screen overflow-hidden">
@@ -1029,7 +1035,7 @@ export default function Home() {
       {/* ════════════════════════════════════════════════════════════════════════
           02 — EXPERIENCES
       ════════════════════════════════════════════════════════════════════════ */}
-      <div className="relative z-30 overflow-x-hidden flex flex-col">
+      <div className="relative z-30 overflow-x-clip flex flex-col">
         <Chapter num="02" eyebrow="Journey" title="Experience." isMobile={isMobile} />
 
         <section
@@ -1099,7 +1105,7 @@ export default function Home() {
       {/* ════════════════════════════════════════════════════════════════════════
           03 — SKILLSET
       ════════════════════════════════════════════════════════════════════════ */}
-      <div className="relative z-30 overflow-x-hidden flex flex-col">
+      <div className="relative z-30 overflow-x-clip flex flex-col">
         <Chapter num="03" eyebrow="Skills" title="Skills." isMobile={isMobile} />
 
         <section
@@ -1163,7 +1169,7 @@ export default function Home() {
       {/* ════════════════════════════════════════════════════════════════════════
           04 — CERTIFICATIONS
       ════════════════════════════════════════════════════════════════════════ */}
-      <div className="relative z-30 overflow-x-hidden flex flex-col">
+      <div className="relative z-30 overflow-x-clip flex flex-col">
         <Chapter num="04" eyebrow="Licenses & Certs" title="Certs." isMobile={isMobile} />
 
         <section
