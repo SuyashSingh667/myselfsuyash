@@ -117,7 +117,7 @@
   font-weight: 500;
   color: #27272a;
   width: 90%;
-  max-width: 580px;
+  max-width: 660px;
   pointer-events: none;
   transition: opacity 0.4s ease, transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
 }
