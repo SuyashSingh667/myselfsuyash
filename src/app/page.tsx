@@ -81,7 +81,7 @@ interface Project {
 const projects: Project[] = [
   {
     title: "Tribe",
-    description: "Centralized campus clubs and events hub built with React, TypeScript, Vite, and Tailwind CSS — featuring dynamic calendar planning, real-time filtering, multi-council portals, and AI interest-vector club matching.",
+    description: "Centralized campus clubs and events hub built with React, TypeScript, Vite, and Tailwind CSS, featuring dynamic calendar planning, real-time filtering, multi-council portals, and AI interest-vector club matching.",
     image: "/images/projects/tribe_poster.jpg?v=10",
     link: "https://tribe-app-omega.vercel.app",
     github: "https://github.com/SuyashSingh667/TRIBE_BENNETT",
@@ -121,7 +121,7 @@ const projects: Project[] = [
   },
   {
     title: "Wi-Safe",
-    description: "Built as a freelance project for Vendici Studios — a cross-platform consumer network security and intelligence platform designed to continuously observe, measure, analyze, remember, assess, and protect network connections across Android and iOS.",
+    description: "Built as a freelance project for Vendici Studios, Wi-Safe is a cross-platform consumer network security and intelligence platform designed to continuously observe, measure, analyze, remember, assess, and protect network connections across Android and iOS.",
     image: "/images/projects/wisafe_poster.jpg",
     link: "https://wisafe-vendici.vercel.app/",
     github: "https://github.com/SuyashSingh667/wi-safe-web",
