@@ -121,7 +121,7 @@ const projects: Project[] = [
   },
   {
     title: "Wi-Safe",
-    description: "Built as a freelance project for Vendici Studios, Wi-Safe is a cross-platform consumer network security and intelligence platform designed to continuously observe, measure, analyze, remember, assess, and protect network connections across Android and iOS.",
+    description: "Built as a freelance project for Vendici Studios, this interactive showcase website presents Wi-Safe, a cross-platform consumer network security and intelligence platform designed to observe, analyze, and protect network connections across Android and iOS.",
     image: "/images/projects/wisafe_poster.jpg",
     link: "https://wisafe-vendici.vercel.app/",
     github: "https://github.com/SuyashSingh667/wi-safe-web",
