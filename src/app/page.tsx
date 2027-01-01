@@ -111,6 +111,14 @@ const projects: Project[] = [
     github: "https://github.com/SuyashSingh667/PRAM-Engine",
     live: "https://pram-engine.vercel.app/",
   },
+  {
+    title: "Musakui",
+    description: "Victorian Kanji Studio — an interactive Japanese kanji, katakana, and grammar learning platform built with TypeScript for daily structured practice.",
+    image: "/images/projects/musakui_poster.jpg",
+    link: "https://musakui.vercel.app/",
+    github: "https://github.com/SuyashSingh667/musakui",
+    live: "https://musakui.vercel.app/",
+  },
 ];
 
 const experiences = [
@@ -856,10 +864,10 @@ export default function Home() {
     // Create a larger array so adjacent instances on the 3D sphere don't repeat the same project
     // Putting baseItems[0] (Tribe) at index 9 ensures it is exactly in the center by default!
     return [
-      baseItems[1], baseItems[2], baseItems[3], baseItems[0],
-      baseItems[3], baseItems[1], baseItems[0], baseItems[2],
-      baseItems[2], baseItems[0], baseItems[1], baseItems[3],
-      baseItems[0], baseItems[3], baseItems[2], baseItems[1],
+      baseItems[1], baseItems[2], baseItems[3], baseItems[4],
+      baseItems[3], baseItems[4], baseItems[0], baseItems[2],
+      baseItems[2], baseItems[0], baseItems[1], baseItems[4],
+      baseItems[0], baseItems[3], baseItems[4], baseItems[1],
     ];
   }, []);
 

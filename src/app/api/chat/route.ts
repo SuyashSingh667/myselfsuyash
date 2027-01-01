@@ -69,6 +69,7 @@ About Suyash:
   * SkySentinel: A space situational awareness platform that monitors, visualizes, and predicts risks in Earth's orbit. Built with React, TypeScript, Tailwind CSS, Three.js, CesiumJS, and Flask, integrating live TLE data for real-time satellite tracking, collision prediction, space weather insights, and interactive analytics dashboards.
   * Tribe: Centralized campus clubs and events hub built with React, TypeScript, Vite, and Tailwind CSS. Features dynamic calendar-based planning, real-time event filtering, multi-council portals, and a multi-step AI questionnaire matching students to clubs based on interest vectors.
   * VoteSamvidhan: A secure blockchain-backed election integrity and digital voting platform with constitutional literacy.
+  * Musakui: Victorian Kanji Studio — an interactive Japanese kanji, katakana, and grammar learning platform built with TypeScript (https://musakui.vercel.app/).
 - Technical Skills:
   * Languages: Python, C++, JavaScript, TypeScript, SQL.
   * Frontend: React.js, Next.js, Three.js, Tailwind CSS, Responsive UI Design.
