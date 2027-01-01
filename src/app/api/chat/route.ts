@@ -70,7 +70,7 @@ About Suyash:
   * Tribe: Centralized campus clubs and events hub built with React, TypeScript, Vite, and Tailwind CSS. Features dynamic calendar-based planning, real-time event filtering, multi-council portals, and a multi-step AI questionnaire matching students to clubs based on interest vectors.
   * VoteSamvidhan: A secure blockchain-backed election integrity and digital voting platform with constitutional literacy.
   * Musakui: Helps users master JLPT N5–N1 kanji, katakana, hiragana and grammar with stroke-order practice, mnemonic stories, and spaced repetition, syncing progress across web and iPhone with interactive widgets (https://musakui.vercel.app/).
-  * Wi-Safe: Cross-platform consumer network security and intelligence platform designed to continuously observe, measure, analyze, remember, assess, and protect network connections across Android and iOS (https://wisafe-vendici.vercel.app/).
+  * Wi-Safe: Built as a freelance project for Vendici Studios — a cross-platform consumer network security and intelligence platform designed to continuously observe, measure, analyze, remember, assess, and protect network connections across Android and iOS (https://wisafe-vendici.vercel.app/).
 - Technical Skills:
   * Languages: Python, C++, JavaScript, TypeScript, SQL.
   * Frontend: React.js, Next.js, Three.js, Tailwind CSS, Responsive UI Design.
