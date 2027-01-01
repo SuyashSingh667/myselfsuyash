@@ -71,6 +71,7 @@ export default function RootLayout({
         <link rel="preload" href="/images/projects/votesamvidhan_poster.jpg?v=10" as="image" />
         <link rel="preload" href="/images/projectPosters/in_this_blue_vhs_style_image_remove_the_adobe_stock_watermark_and_the_vertical.jpg" as="image" />
         <link rel="preload" href="/images/projects/musakui_poster.jpg" as="image" />
+        <link rel="preload" href="/images/projects/wisafe_poster.jpg" as="image" />
       </head>
       <body className="min-h-full flex flex-col">
         <ThemeProvider>
